@@ -1,0 +1,54 @@
+.ui {
+    position: fixed;
+    top: 80%;
+    left: 5%;
+    z-index: 10;
+}
+
+button {
+    display: block;
+    margin: 2vh 0;
+    padding: 20px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+body {
+    background: #FFFFFF;
+    transition: background 0.5s ease;
+}
+
+.stage {
+    width: 100vw; height: 120vh;
+    display: grid;
+    place-items: center;
+    perspective: 900px;
+    justify-content: center;
+  align-items: center;
+}
+
+.world {
+    width: 1px; height: 1px;
+    transform-style: preserve-3d;
+    transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    
+}
+
+.panel {
+    position: absolute;
+   margin: auto;
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.18);
+    cursor: pointer;
+    transform: translate3d(var(--x), var(--y), var(--z));
+}
+
+
+/* .panel:hover {
+    transform: scale(1.05);
+    transition: transform 1s ease-out;
+ 
+} */
